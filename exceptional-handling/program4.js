@@ -24,6 +24,9 @@ function Addition(x, y) {
 
         console.log("Error:", error.message);
 
+    } finally {
+
+        console.log("Thank you for your time!");
     }
 }
 
